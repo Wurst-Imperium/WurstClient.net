@@ -21,9 +21,10 @@ feed:
     updates:
       path: "/wurst-updates.xml"
 
-latest_mcversion: "26.3"
+latest_mcversion: "26.4"
 
 supported_mcversions:
+- '26.4'
 - '26.3'
 - '26.2'
 - "26.1.2"
