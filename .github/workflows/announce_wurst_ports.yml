@@ -14,16 +14,11 @@ on:
         description: "Don't actually upload the announcement"
         type: boolean
         default: false
-      distinct_id:
-        required: false
 
 jobs:
   announce:
     runs-on: ubuntu-latest
     steps:
-
-    - name: Echo distinct ID ${{ inputs.distinct_id }}
-      run: echo ${{ inputs.distinct_id }}
 
     - name: Checkout repository
       uses: actions/checkout@v7

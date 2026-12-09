@@ -14,8 +14,6 @@ on:
       fapi_version:
         description: "Fabric API version"
         required: true
-      distinct_id:
-        required: false
 
 permissions:
   # To wait for older runs
@@ -27,9 +25,6 @@ jobs:
   update_post:
     runs-on: ubuntu-latest
     steps:
-
-    - name: Echo distinct ID ${{ inputs.distinct_id }}
-      run: echo ${{ inputs.distinct_id }}
 
     - name: Wait for older add_wurst_port.yml runs
       uses: Wurst-Imperium/wait-for-older-runs@v1
